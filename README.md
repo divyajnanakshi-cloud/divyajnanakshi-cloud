@@ -15,6 +15,8 @@
 | [**cricket-bowling-analytics**](https://github.com/divyajnanakshi-cloud/cricket-bowling-analytics) | Bowler pose through the delivery, phase segmentation, elbow/knee angles, release point and ball tracking | MMPose · YOLO · OpenCV |
 | [**badminton-player-analytics**](https://github.com/divyajnanakshi-cloud/badminton-player-analytics) | Player detection and tracking, pose, court calibration and footwork metrics (distance, speed, coverage, split-steps) | YOLO · ByteTrack · MMPose · OpenCV |
 
+**More:** [swinbert_strokeclassification](https://github.com/divyajnanakshi-cloud/swinbert_strokeclassification) (video-transformer stroke classification) · [rag_visist](https://github.com/divyajnanakshi-cloud/rag_visist) (multi-stage multimodal RAG) · [signlanguage2caption](https://github.com/divyajnanakshi-cloud/signlanguage2caption) (real-time sign language to text) · [phishing-detector](https://github.com/divyajnanakshi-cloud/phishing-detector) (Chrome extension) · [credit_default_prediction](https://github.com/divyajnanakshi-cloud/credit_default_prediction) · [brain_tumour](https://github.com/divyajnanakshi-cloud/brain_tumour)
+
 ### Tech I use
 
 `Python` `PyTorch` `TensorFlow` `OpenCV` `YOLO` `MMPose` `Transformers` `Hugging Face` `scikit-learn` `XGBoost` `Claude API` `OpenAI API` `RAG` `Node.js` `Express` `PostgreSQL` `MongoDB` `Linux`
