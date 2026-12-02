@@ -2,7 +2,7 @@
 
 **AI / ML Engineer** in Bengaluru, working on **computer vision for sports video** and **LLM-powered automation**.
 
-- 🏸 2 years building badminton analytics in production: shuttlecock tracking (TrackNetV3/V4), stroke recognition with Transformers (BST, TemPose), YOLO player tracking and MMPose pose analytics
+- 🏸 2 years building sports-video AI in production (badminton and cricket): shuttle/ball tracking (TrackNetV3/V4), Transformer stroke recognition (BST, TemPose), YOLO + MMPose pose analytics, automatic rally highlights with live stroke captions, and the evaluation tooling to improve them
 - 🤖 Now building LLM agents that talk to customers on WhatsApp and voice: Claude/OpenAI APIs, structured outputs, webhooks, human hand-off
 - 📈 Earlier: explainable credit scoring (XGBoost + SHAP, MAE 13 → 3.0) and churn prediction
 
@@ -10,8 +10,9 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**shuttle-tracknet**](https://github.com/divyajnanakshi-cloud/shuttle-tracknet) | Shuttlecock tracking from badminton video with a TrackNet-style heatmap network, trajectory cleaning, rally and hit detection | PyTorch · OpenCV |
-| [**badminton-stroke-transformer**](https://github.com/divyajnanakshi-cloud/badminton-stroke-transformer) | Stroke-type recognition from both players' poses and the shuttle trajectory with a BST-style Transformer | PyTorch · MMPose |
+| [**shuttle-tracknet**](https://github.com/divyajnanakshi-cloud/shuttle-tracknet) | Shuttlecock tracking with a TrackNet-style heatmap network, trajectory cleaning, rally/hit detection, IoU rally evaluation and highlight reels | PyTorch · OpenCV |
+| [**badminton-stroke-transformer**](https://github.com/divyajnanakshi-cloud/badminton-stroke-transformer) | Stroke-type recognition from both players' poses and the shuttle trajectory with a BST-style Transformer, plus confusion-pair error-review videos | PyTorch · MMPose |
+| [**cricket-bowling-analytics**](https://github.com/divyajnanakshi-cloud/cricket-bowling-analytics) | Bowler pose through the delivery, phase segmentation, elbow/knee angles, release point and ball tracking | MMPose · YOLO · OpenCV |
 | [**badminton-player-analytics**](https://github.com/divyajnanakshi-cloud/badminton-player-analytics) | Player detection and tracking, pose, court calibration and footwork metrics (distance, speed, coverage, split-steps) | YOLO · ByteTrack · MMPose · OpenCV |
 
 ### Tech I use
